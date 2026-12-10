@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>US Startup Funding Directory (636 SEC Form D Filings · Last 14 Days · 2026-12-10)</title>
+  <meta name="description" content="Search 636 US startups raising private capital per SEC Form D filings, by state and industry. Updated 2026-12-10." />
+  <link rel="canonical" href="https://minjuuuun.github.io/us-startup-funding-formd-directory/" />
+  <style>
+:root {
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --ink: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --accent: #0f5132;
+  --accent-soft: #ecfdf5;
+  --accent-hover: #0a3622;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+header.top {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+}
+.top-inner {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+}
+.brand { font-weight: 700; font-size: 16px; color: var(--ink); letter-spacing: -0.01em; }
+.brand span { color: var(--accent); }
+.nav { display: flex; gap: 18px; font-size: 14px; font-weight: 500; }
+.hero { padding: 40px 0 28px; border-bottom: 1px solid var(--border); }
+.eyebrow {
+  display: inline-block; font-size: 12px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--accent); background: var(--accent-soft);
+  padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+}
+h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 38px); line-height: 1.15; letter-spacing: -0.025em; }
+.lead { margin: 0 0 22px; color: var(--muted); font-size: 16px; max-width: 720px; }
+.kpis {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px; margin: 20px 0 0;
+}
+.kpi {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+}
+.kpi .val { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.kpi .lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.cta-strip {
+  margin-top: 24px; background: #111827; color: #f9fafb; border-radius: 12px;
+  padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+}
+.cta-strip h2 { margin: 0 0 4px; font-size: 16px; color: #ffffff; }
+.cta-strip p { margin: 0; font-size: 13px; color: #d1d5db; }
+.cta-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  display: inline-block; padding: 9px 15px; border-radius: 8px; font-size: 13px; font-weight: 600;
+  border: 1px solid transparent; cursor: pointer;
+}
+.btn-primary { background: #10b981; color: #052e16; }
+.btn-primary:hover { background: #34d399; text-decoration: none; }
+.btn-ghost { background: transparent; color: #f9fafb; border-color: #4b5563; }
+.btn-ghost:hover { border-color: #9ca3af; text-decoration: none; }
+main { padding: 32px 0 56px; }
+.section-title { font-size: 20px; font-weight: 700; margin: 0 0 14px; letter-spacing: -0.015em; }
+.controls {
+  display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px;
+}
+.controls input, .controls select {
+  padding: 10px 13px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); font-size: 14px; color: var(--ink);
+}
+.controls input { flex: 1 1 260px; }
+.table-wrap {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow-x: auto;
+}
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+th { background: #f9fafb; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+.badge {
+  display: inline-block; font-size: 11px; padding: 2px 7px; border-radius: 999px;
+  background: #f3f4f6; color: #374151; margin: 2px 4px 2px 0; white-space: nowrap;
+}
+.badge-a { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.grid-links {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin-bottom: 36px;
+}
+.card-link {
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 14px; font-size: 14px; color: var(--ink);
+}
+.card-link:hover { border-color: var(--accent); text-decoration: none; }
+.card-link .cnt { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.meta-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+footer {
+  border-top: 1px solid var(--border); padding: 28px 0; font-size: 13px; color: var(--muted);
+}
+.crumb { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "US Startup Funding Filings (SEC Form D), last 14 days (2026-12-10)", "description": "Directory of 636 companies raising private capital per SEC Form D, by state and industry.", "url": "https://minjuuuun.github.io/us-startup-funding-formd-directory/", "license": "https://www.usa.gov/government-works", "dateModified": "2026-12-10"}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="./index.html">US Startup Funding <span>Directory</span></a>
+    <nav class="nav">
+      <a href="./index.html#search">Search Filings</a>
+      <a href="./index.html#states">By State</a>
+      <a href="./index.html#industries">By Industry</a>
+      <a href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" target="_blank" rel="noopener">API / MCP</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">SEC EDGAR Form D · Last 14 days · 2026-12-10</span>
+    <h1>US Startup Funding Directory</h1>
+    <p class="lead">Search <strong>636</strong> companies that told the SEC they are raising private capital in the last 14 days — by state and industry. Built from official Form D filings; pooled investment funds excluded.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="val">636</div><div class="lbl">Companies Raising (14d)</div></div>
+      <div class="kpi"><div class="val">372</div><div class="lbl">Offerings $1M+</div></div>
+      <div class="kpi"><div class="val">$6.31B</div><div class="lbl">Reported Sold</div></div>
+      <div class="kpi"><div class="val">62</div><div class="lbl">States &amp; Countries</div></div>
+    </div>
+    
+<div class="cta-strip">
+  <div>
+    <h2>Want all 636 startup funding filings as a clean CSV, plus the 372 rounds of $1M+?</h2>
+    <p>Issuer, city, state, industry, offering size, amount sold and investor count from SEC Form D — deduplicated and ready for sales lead lists.</p>
+  </div>
+  <div class="cta-btns">
+    <a class="btn btn-primary" href="https://kdataworks.gumroad.com/" target="_blank" rel="noopener">Get Full Funding CSV Pack</a>
+    <a class="btn btn-ghost" href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" target="_blank" rel="noopener">Connect via MCP / Apify API</a>
+  </div>
+</div>
+  </div>
+</section>
+<main class="wrap">
+  <section id="search" style="margin-bottom:40px;">
+    <h2 class="section-title">Instant Funding Lookup</h2>
+    <div class="controls">
+      <input id="sq" type="search" placeholder="Search company, city, state or industry (e.g. Austin, Biotechnology, CA)..." />
+      <select id="sf">
+        <option value="all">All round sizes</option>
+        <option value="1m">$1M+ only</option>
+        <option value="10m">$10M+ only</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Company</th><th>Location</th><th>Industry</th><th>Offering</th><th>Filed</th></tr></thead>
+        <tbody id="sbody"><tr><td colspan="5" style="color:#6b7280;">Loading search index...</td></tr></tbody>
+      </table>
+    </div>
+    <p class="meta-note" id="smeta">Loading...</p>
+  </section>
+
+  <section id="states">
+    <h2 class="section-title">Browse by State</h2>
+    <div class="grid-links"><a class="card-link" href="state/california.html"><span>California</span><span class="cnt">117</span></a><a class="card-link" href="state/texas.html"><span>Texas</span><span class="cnt">55</span></a><a class="card-link" href="state/new-york.html"><span>New York</span><span class="cnt">51</span></a><a class="card-link" href="state/florida.html"><span>Florida</span><span class="cnt">30</span></a><a class="card-link" href="state/colorado.html"><span>Colorado</span><span class="cnt">27</span></a><a class="card-link" href="state/nevada.html"><span>Nevada</span><span class="cnt">26</span></a><a class="card-link" href="state/massachusetts.html"><span>Massachusetts</span><span class="cnt">25</span></a><a class="card-link" href="state/georgia.html"><span>Georgia</span><span class="cnt">23</span></a><a class="card-link" href="state/delaware.html"><span>Delaware</span><span class="cnt">20</span></a><a class="card-link" href="state/washington.html"><span>Washington</span><span class="cnt">19</span></a><a class="card-link" href="state/pennsylvania.html"><span>Pennsylvania</span><span class="cnt">18</span></a><a class="card-link" href="state/north-carolina.html"><span>North Carolina</span><span class="cnt">17</span></a><a class="card-link" href="state/new-jersey.html"><span>New Jersey</span><span class="cnt">16</span></a><a class="card-link" href="state/virginia.html"><span>Virginia</span><span class="cnt">14</span></a><a class="card-link" href="state/maryland.html"><span>Maryland</span><span class="cnt">13</span></a><a class="card-link" href="state/illinois.html"><span>Illinois</span><span class="cnt">13</span></a><a class="card-link" href="state/minnesota.html"><span>Minnesota</span><span class="cnt">10</span></a><a class="card-link" href="state/michigan.html"><span>Michigan</span><span class="cnt">10</span></a><a class="card-link" href="state/utah.html"><span>Utah</span><span class="cnt">10</span></a><a class="card-link" href="state/british-columbia-canada.html"><span>British Columbia, Canada</span><span class="cnt">9</span></a><a class="card-link" href="state/indiana.html"><span>Indiana</span><span class="cnt">9</span></a><a class="card-link" href="state/tennessee.html"><span>Tennessee</span><span class="cnt">9</span></a><a class="card-link" href="state/connecticut.html"><span>Connecticut</span><span class="cnt">7</span></a><a class="card-link" href="state/ohio.html"><span>Ohio</span><span class="cnt">7</span></a><a class="card-link" href="state/missouri.html"><span>Missouri</span><span class="cnt">6</span></a><a class="card-link" href="state/vermont.html"><span>Vermont</span><span class="cnt">5</span></a><a class="card-link" href="state/idaho.html"><span>Idaho</span><span class="cnt">4</span></a><a class="card-link" href="state/wisconsin.html"><span>Wisconsin</span><span class="cnt">4</span></a><a class="card-link" href="state/district-of-columbia.html"><span>District of Columbia</span><span class="cnt">4</span></a><a class="card-link" href="state/south-carolina.html"><span>South Carolina</span><span class="cnt">3</span></a><a class="card-link" href="state/x0.html"><span>X0</span><span class="cnt">3</span></a><a class="card-link" href="state/maine.html"><span>Maine</span><span class="cnt">3</span></a><a class="card-link" href="state/oregon.html"><span>Oregon</span><span class="cnt">3</span></a><a class="card-link" href="state/iowa.html"><span>Iowa</span><span class="cnt">3</span></a><a class="card-link" href="state/new-mexico.html"><span>New Mexico</span><span class="cnt">3</span></a><a class="card-link" href="state/arizona.html"><span>Arizona</span><span class="cnt">3</span></a><a class="card-link" href="state/arkansas.html"><span>Arkansas</span><span class="cnt">3</span></a><a class="card-link" href="state/hong-kong.html"><span>Hong Kong</span><span class="cnt">2</span></a><a class="card-link" href="state/wyoming.html"><span>Wyoming</span><span class="cnt">2</span></a><a class="card-link" href="state/alabama.html"><span>Alabama</span><span class="cnt">2</span></a><a class="card-link" href="state/new-hampshire.html"><span>New Hampshire</span><span class="cnt">2</span></a><a class="card-link" href="state/ontario-canada.html"><span>Ontario, Canada</span><span class="cnt">2</span></a><a class="card-link" href="state/puerto-rico.html"><span>Puerto Rico</span><span class="cnt">2</span></a><a class="card-link" href="state/kentucky.html"><span>Kentucky</span><span class="cnt">2</span></a><a class="card-link" href="state/mississippi.html"><span>Mississippi</span><span class="cnt">2</span></a><a class="card-link" href="state/kansas.html"><span>Kansas</span><span class="cnt">2</span></a><a class="card-link" href="state/n8.html"><span>N8</span><span class="cnt">1</span></a><a class="card-link" href="state/q2.html"><span>Q2</span><span class="cnt">1</span></a><a class="card-link" href="state/m5.html"><span>M5</span><span class="cnt">1</span></a><a class="card-link" href="state/montana.html"><span>Montana</span><span class="cnt">1</span></a></div>
+  </section>
+
+  <section id="industries">
+    <h2 class="section-title">Browse by Industry</h2>
+    <div class="grid-links"><a class="card-link" href="industry/other-technology.html"><span>Other Technology</span><span class="cnt">150</span></a><a class="card-link" href="industry/other.html"><span>Other</span><span class="cnt">129</span></a><a class="card-link" href="industry/reits-and-finance.html"><span>REITS and Finance</span><span class="cnt">47</span></a><a class="card-link" href="industry/commercial.html"><span>Commercial</span><span class="cnt">45</span></a><a class="card-link" href="industry/other-real-estate.html"><span>Other Real Estate</span><span class="cnt">41</span></a><a class="card-link" href="industry/residential.html"><span>Residential</span><span class="cnt">35</span></a><a class="card-link" href="industry/investing.html"><span>Investing</span><span class="cnt">31</span></a><a class="card-link" href="industry/other-health-care.html"><span>Other Health Care</span><span class="cnt">29</span></a><a class="card-link" href="industry/biotechnology.html"><span>Biotechnology</span><span class="cnt">24</span></a><a class="card-link" href="industry/business-services.html"><span>Business Services</span><span class="cnt">17</span></a><a class="card-link" href="industry/manufacturing.html"><span>Manufacturing</span><span class="cnt">15</span></a><a class="card-link" href="industry/other-energy.html"><span>Other Energy</span><span class="cnt">13</span></a><a class="card-link" href="industry/oil-and-gas.html"><span>Oil and Gas</span><span class="cnt">12</span></a><a class="card-link" href="industry/other-banking-and-financial-services.html"><span>Other Banking and Financial Services</span><span class="cnt">9</span></a><a class="card-link" href="industry/restaurants.html"><span>Restaurants</span><span class="cnt">7</span></a><a class="card-link" href="industry/retailing.html"><span>Retailing</span><span class="cnt">5</span></a><a class="card-link" href="industry/agriculture.html"><span>Agriculture</span><span class="cnt">5</span></a><a class="card-link" href="industry/pharmaceuticals.html"><span>Pharmaceuticals</span><span class="cnt">4</span></a><a class="card-link" href="industry/computers.html"><span>Computers</span><span class="cnt">4</span></a><a class="card-link" href="industry/commercial-banking.html"><span>Commercial Banking</span><span class="cnt">3</span></a><a class="card-link" href="industry/construction.html"><span>Construction</span><span class="cnt">3</span></a><a class="card-link" href="industry/telecommunications.html"><span>Telecommunications</span><span class="cnt">2</span></a><a class="card-link" href="industry/insurance.html"><span>Insurance</span><span class="cnt">2</span></a><a class="card-link" href="industry/lodging-and-conventions.html"><span>Lodging and Conventions</span><span class="cnt">2</span></a><a class="card-link" href="industry/energy-conservation.html"><span>Energy Conservation</span><span class="cnt">1</span></a><a class="card-link" href="industry/investment-banking.html"><span>Investment Banking</span><span class="cnt">1</span></a></div>
+  </section>
+</main>
+<script>
+let DATA = [];
+const sbody = document.getElementById('sbody');
+const smeta = document.getElementById('smeta');
+const sq = document.getElementById('sq');
+const sf = document.getElementById('sf');
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function fmt(v) {
+  if (!v) return '—';
+  if (v >= 1e9) return '$' + (v/1e9).toFixed(2) + 'B';
+  if (v >= 1e6) return '$' + (v/1e6).toFixed(1) + 'M';
+  return '$' + v.toLocaleString('en-US');
+}
+function render() {
+  const q = sq.value.trim().toLowerCase();
+  const f = sf.value;
+  let hits = 0;
+  const out = [];
+  for (const r of DATA) {
+    if (f === '1m' && r[4] < 1e6) continue;
+    if (f === '10m' && r[4] < 1e7) continue;
+    if (q && !(r[0] + ' ' + r[1] + ' ' + r[2] + ' ' + r[3]).toLowerCase().includes(q)) continue;
+    hits++;
+    if (out.length < 60) {
+      out.push(`<tr><td><a href="${esc(r[7])}" target="_blank" rel="noopener nofollow"><strong>${esc(r[0])}</strong></a></td><td>${esc([r[1], r[2]].filter(Boolean).join(', ') || '—')}</td><td>${esc(r[3] || '—')}</td><td>${fmt(r[4])}</td><td>${esc(r[6])}</td></tr>`);
+    }
+  }
+  sbody.innerHTML = out.length ? out.join('') : '<tr><td colspan="5" style="color:#6b7280;">No matches. Try a state or industry page below.</td></tr>';
+  smeta.textContent = `Showing ${out.length} of ${hits.toLocaleString()} matches among ${DATA.length.toLocaleString()} filings in the instant index (full dataset: 636 companies in the CSV pack).`;
+}
+fetch('./search_index.json').then(r => r.json()).then(d => { DATA = d; render(); })
+  .catch(() => { sbody.innerHTML = '<tr><td colspan="5">Browse the state and industry directories below.</td></tr>'; });
+sq.addEventListener('input', render);
+sf.addEventListener('change', render);
+</script>
+
+<footer>
+  <div class="wrap">
+    <p>Data source: U.S. SEC EDGAR Form D filings (public domain), window <strong>2026-12-10</strong>. Form D is a self-reported notice of an exempt offering; it is not an endorsement or a guarantee that money was raised. Pooled investment funds are excluded.</p>
+    <p>Maintained by <a href="https://apify.com/kdata-works" target="_blank" rel="noopener">kdata-works</a> · <a href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" target="_blank" rel="noopener">Open-Source MCP Server</a> · <a href="https://kdataworks.gumroad.com/" target="_blank" rel="noopener">Cleaned B2B Data Packs</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minjuuuun.github.io/us-startup-funding-formd-directory/sitemap.xml
